@@ -15,7 +15,7 @@ export default function Register() {
     //trim é uma função ou método usado para remover espaços em branco 
     async function handleRegister() {
         if (!email.trim() || !password || !confirm)
-            return Alert.alert('Atenção', 'Preencha todos os campos');
+            return Alert.alert('Atenção', 'Preencha todos os campos'),
         console.log('Preencha todos os campos')
         if (password.length < 6)
             return Alert.alert('Atenção', 'A senha deve ter no mínimo 6 caracteres');
@@ -28,7 +28,7 @@ export default function Register() {
                 Alert.alert('Erro', error.message);
                 console.log('Erro', error.message); return;
             }
-            if (data.session) router.replace();
+            //if (data.session) router.replace();
             else {
                 Alert.alert('Cadastro realizado', 'Confirme seu e-mail, se necessário.'); 
                 console.log('cadastro realizado');
